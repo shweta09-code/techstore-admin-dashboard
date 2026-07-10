@@ -1,8 +1,8 @@
-# TechStore Admin Dashboard
+# 🛒 TechStore Admin Dashboard
 
 A responsive Admin Dashboard built using React, Context API, Tailwind CSS, and Recharts.
 
-## Features
+## ✨ Features
 - Authentication
 - Protected Routes
 - Dashboard Charts
@@ -12,7 +12,7 @@ A responsive Admin Dashboard built using React, Context API, Tailwind CSS, and R
 - CRUD Operations
 - Search, Filter, Sort & Pagination
 
-## Tech Stack
+## 🛠️ Tech Stack
 - React
 - Context API
 - Tailwind CSS
@@ -28,3 +28,9 @@ Password: Admin@123
 
 npm install
 npm run dev
+
+## 👩‍💻 Author
+
+**Shweta**
+
+GitHub: https://github.com/shweta09-code
